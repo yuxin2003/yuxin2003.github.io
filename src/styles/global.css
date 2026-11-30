@@ -180,6 +180,8 @@ p {
   font-size: clamp(1.25rem, 2vw, 1.7rem);
   line-height: 1.5;
   letter-spacing: -0.02em;
+  text-align: justify;
+  text-justify: inter-word;
 }
 
 .research-intro p + p {
