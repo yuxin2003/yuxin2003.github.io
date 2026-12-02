@@ -40,17 +40,35 @@ const featuredCourses = courses.slice(0, 3);
 
 
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
+ <head>
+  <!-- Google Analytics 4 -->
+  <script
+    is:inline
+    async
+    src="https://www.googletagmanager.com/gtag/js?id=G-0B6HE4BJT9"
+  ></script>
 
-    <meta
-      name="description"
-      content="Personal academic website of Yuxin Chen"
-    />
+  <script is:inline>
+    window.dataLayer = window.dataLayer || [];
 
-    <title>Yuxin Chen</title>
-  </head>
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag("js", new Date());
+    gtag("config", "G-0B6HE4BJT9");
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width" />
+
+  <meta
+    name="description"
+    content="Personal academic website of Yuxin Chen"
+  />
+
+  <title>Yuxin Chen</title>
+</head>
 
   <body>
     <Header />
